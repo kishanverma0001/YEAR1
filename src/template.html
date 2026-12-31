@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070105">
+<title>Flower for Her ♡</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main>
+  <section class="window" aria-label="Flower for her">
+    <header>
+      <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h1>Flower_for_Her <span>— made of “I love you”</span></h1>
+      <div class="tools">
+        <button id="restart" aria-label="Replay" title="Replay">
+          <svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg>
+        </button>
+        <button id="sound" aria-label="Play with sound" title="Play with sound">
+          <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9Z" fill="currentColor"/>
+          <path class="off" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>
+        </button>
+      </div>
+    </header>
+    <div class="scene">
+      <canvas id="garden" aria-label="A rose of tiny love notes blooms around five portraits"></canvas>
+      <div class="counts">
+        <div>“i love you”s</div>
+        <p><b id="words">0</b> / 50,524</p>
+        <div>languages</div>
+        <p><b id="langs">1</b> / 60</p>
+      </div>
+      <div id="dedication">a flower that never fades,<br>made of you</div>
+      <button id="toggle" aria-label="Pause animation">
+        <svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z" stroke="none" fill="currentColor"/></svg>
+      </button>
+    </div>
+    <div id="progress"><div></div><input aria-label="Seek" type="range" min="0" max="23.4" step=".01" value="0"></div>
+    <div class="timeline">
+      <button data-time=".98" style="--light:#80f3be"><i></i>stem</button>
+      <button data-time="2.25" style="--light:#ff5087"><i></i>bud</button>
+      <button data-time="3.58" style="--light:#ffafcf"><i></i>bloom</button>
+      <button data-time="5.1" style="--light:#ffedd8"><i></i>her</button>
+      <time>00:00</time>
+    </div>
+  </section>
+  <h2>pov: he wrote “i love you” 50,000 times...<br>in 60 languages</h2>
+  <section class="window editor" aria-label="The making of the flower">
+    <nav aria-label="Files">
+      <button aria-pressed="true">languages.json</button>
+      <button aria-pressed="false">petals.js</button>
+      <button aria-pressed="false">herPictures.js</button>
+    </nav>
+    <div id="files">
+      <div id="json"></div>
+      <div id="petals" hidden></div>
+      <div id="pictures" hidden></div>
+    </div>
+    <footer>
+      <span class="live"><i></i>live</span><span id="format">JSON</span>
+      <span class="made">made with love</span><span id="location"></span>
+      <svg viewBox="0 0 24 24"><path d="M12 21C10 19 2 14 2 8.5A5.5 5.5 0 0 1 12 5a5.5 5.5 0 0 1 10 3.5C22 14 14 19 12 21z"/></svg>
+    </footer>
+  </section>
+</main>
+<audio id="music" preload="auto" src="assets/recording.m4a"></audio>
+<script>
+const portraits = /*PHOTOS*/;
+/*SCRIPT*/
+</script>
+</body>
+</html>
